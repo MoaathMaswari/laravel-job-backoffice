@@ -9,15 +9,16 @@
     ],
     "license": "MIT",
     "repositories": [{
-        "type": "path",
-        "url": "../job-shared"
+        "type": "vcs",
+        "url": "https://github.com/MoaathMaswari/laravel-job-board-shared-library.git"
     }],
     "require": {
         "php": "^8.3",
+        "google/apiclient-services": "*",
+        "job/shared": "*",
         "laravel/framework": "^13.8",
         "laravel/tinker": "^3.0",
-        "masbug/flysystem-google-drive-ext": "^2.5",
-        "job/shared": "*"
+        "masbug/flysystem-google-drive-ext": "^2.5"
     },
     "require-dev": {
         "barryvdh/laravel-ide-helper": "^3.7",
